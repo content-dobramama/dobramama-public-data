@@ -1,7 +1,7 @@
 {
   "version": 1,
   "handlerKey": "horoshop-github",
-  "generatedAt": "2026-12-27T22:00:07.386Z",
+  "generatedAt": "2026-12-28T22:00:01.411Z",
   "block": {
     "id": "cmqs0kcc97tdbqoshsqhlj6z5",
     "name": "Товари на головній",
@@ -43,7 +43,7 @@
       "price": 64999,
       "priceOld": 69999,
       "discount": 0,
-      "quantity": 4,
+      "quantity": 3,
       "popularity": 0,
       "displayInShowcase": true,
       "presence": {
